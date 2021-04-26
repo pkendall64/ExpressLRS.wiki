@@ -3,9 +3,9 @@
   * Can we power down the SX1280 module? TXEN and RXEN disabled?
 * WS2812 on GPIO15
   * extensions to RGB led colors for status
-* Modify web page to scan and save "_home_" network
-  * If "_home_" network stored then run in STA_AP mode when doing WIFI update
+* ~~Modify web page to scan and save "_home_" network~~
+  * ~~If "_home_" network stored then run in STA_AP mode when doing WIFI update~~
 
 # DIY 2400 Rx
-* Modify web page to scan and save "_home_" network
-  * If "_home_" network stored then run in STA_AP mode when doing WIFI update
+* ~~Modify web page to scan and save "_home_" network~~
+  * ~~If "_home_" network stored then run in STA_AP mode when doing WIFI update~~
