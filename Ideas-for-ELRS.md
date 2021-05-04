@@ -3,6 +3,8 @@
   * extensions to RGB led colors for status
 
 # ESP 2400 Rx
+  * Betaflight Passthrough could return the target_name when a special telemetry message is sent
+    * This would allow the uploader to check that the firmware being uploaded is for the correct target
 
 # ESP Targets
 * ~~Modify web page to scan and save "_home_" network~~
