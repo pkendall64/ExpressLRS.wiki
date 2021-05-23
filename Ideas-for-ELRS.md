@@ -1,10 +1,12 @@
 # ESP 2400 Tx
 * WS2812 on GPIO15
-  * extensions to RGB led colors for status
+  * ~~extensions to RGB led colors for status~~
+  * https://github.com/ExpressLRS/ExpressLRS/pull/585
 
 # ESP 2400 Rx
-  * Betaflight Passthrough could return the target_name when a special telemetry message is sent
-    * This would allow the uploader to check that the firmware being uploaded is for the correct target
+  * ~~Betaflight Passthrough could return the target_name when a special telemetry message is sent~~
+    * ~~This would allow the uploader to check that the firmware being uploaded is for the correct target~~
+    * https://github.com/ExpressLRS/ExpressLRS/pull/545
 
 # ESP Targets
 * ~~Modify web page to scan and save "_home_" network~~
