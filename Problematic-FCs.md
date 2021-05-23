@@ -1,7 +1,12 @@
 ESP based RXes Locking into bootloader on powerup
-Matek F405-Wing
-F411 SE
-BetaFpv F3  (STM34F303xC) UART1 ok UART3 and 3 borked
+
+| Flight Controller | Bad UARTs | Good UARTs | RX |
+| --- | --- | --- | --- |
+| TMotor F411 TRON 80 | UART2 | | |
+| BetaFpv F3  (STM34F303xC) | UART3 | UART 1 | EP2 |
 
 Problematic inverters causing passthrough failure
-TMotor F411 UART2 - ES915RX UART5 ok
+| Flight Controller | Bad UARTs | Good UARTs | RX |
+| --- | --- | --- | --- |
+| Matek F405-Wing | UART5 | UART2 | es915rx |
+| Matek Mini F411SE | UART1 | UART2 | R9MX |
