@@ -12,7 +12,7 @@ Crossfire command have a status byte, which is also uses in the parameter write.
 
 Each parameter write is responded to with a single chunk of the parameter with updated status.
 Writes of 1-5 set the update the status record with a new status value and, optionally, an updated info message and respond with the first chunk of the updated status record.
-The script then sends _Poll_ commands which respond with subsequent chunks from the previously updated status record.
+The script then sends _Poll_ commands which respond with subsequent chunks from the previously updated status record. If all previous chunks have been returned then the poll asks for a new status update the first chunk of the new status is returned. 
 
 # Workflows
 
