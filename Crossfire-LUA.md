@@ -23,7 +23,7 @@ There are 2 main workflows.
 1. LUA sends a _Start_ (1) command
 2. The action is performed and the status is updated to _Running_ (2), this first chunk of the status is returned
 3. LUA **loops** sending _Poll_ messages if there are more chunks required, and the next chunk is returned
-4. If the status returned in _Stopped_ (0) then finish.
+4. If the status returned is _Stopped_ (0) then finish.
 5. If the user presses **Return** LUA sends a _Stop_ (5) and the status is reset to 0 and first chunk returned, go back to 3
 6. After the timeout period (ms) LUA sends a _Poll_ message, the status is updated and the first chunk returned, go back to 3
 
