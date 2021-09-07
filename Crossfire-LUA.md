@@ -24,7 +24,8 @@ There are 2 main workflows.
 2. The action is performed and the status is updated to _Running_ (2), this first chunk of the status is returned
 3. LUA **loops** sending _Poll_ messages if there are more chunks required, and the next chunk is returned
 4. If the status returned in _Stopped_ (0) then finish.
-5. After the timeout period (ms) in the response another go back to 3
+5. If the user presses **Return** LUA sends a _Stop_ (5) and the status is reset to 0 and first chunk returned, go back to 3
+6. After the timeout period (ms) LUA sends a _Poll_ message, the status is updated and the first chunk returned, go back to 3
 
 ## Confirmation Workflow
 
@@ -32,8 +33,12 @@ There are 2 main workflows.
 2. status is updated to _Confirmation_ (3), this first chunk of the status is returned
 3. LUA **loops** sending _Poll_ messages if there are more chunks required, and the next chunk is returned
 4. User selects confirm on screen or cancels
-5. LUA sends a _Confirmed_ (4) command
-6. The action is performed and the status is updated to _Running_ (2), this first chunk of the status is returned
-7. LUA **loops** sending _Poll_ messages if there are more chunks required, and the next chunk is returned
-8. If the status returned in _Stopped_ (0) then finish.
-9. After the timeout period (ms) in the response another go back to 7
+   1. Cancelled
+      1. LUA sends a _Stop_ (5) command
+      2. The action is performed and the status is updated to _Stopped_ (0), this first chunk of the status is returned
+   2. Confirmed
+      1. LUA sends a _Confirmed_ (4) command
+      2. The action is performed and the status is updated to _Running_ (2), this first chunk of the status is returned
+      3. LUA **loops** sending _Poll_ messages if there are more chunks required, and the next chunk is returned
+      4. If the status returned in _Stopped_ (0) then finish.
+      5. After the timeout period (ms) LUA sends a _Poll_ message, the status is updated and the first chunk returned, go back to iii
