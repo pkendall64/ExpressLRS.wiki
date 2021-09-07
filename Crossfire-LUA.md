@@ -22,19 +22,18 @@ There are 2 main workflows.
 ## Simple Workflow
 1. LUA sends a _Start_ (1) command
 2. The action is performed and the status is updated to _Running_ (2), this first chunk of the status is returned
-3. LUA sends _Poll_ messages if there are more chunks required, and the next chunk is returned until all chunks returned
+3. LUA **loops** sending _Poll_ messages if there are more chunks required, and the next chunk is returned
 4. If the status returned in _Stopped_ (0) then finish.
 5. After the timeout period (ms) in the response another go back to 3
-
 
 ## Confirmation Workflow
 
 1. LUA sends a _Start_ (1) command
 2. status is updated to _Confirmation_ (3), this first chunk of the status is returned
-3. LUA sends _Poll_ messages if there are more chunks required, and the next chunk is returned until all chunks returned
+3. LUA **loops** sending _Poll_ messages if there are more chunks required, and the next chunk is returned
 4. User selects confirm on screen or cancels
 5. LUA sends a _Confirmed_ (4) command
 6. The action is performed and the status is updated to _Running_ (2), this first chunk of the status is returned
-7. LUA sends _Poll_ messages if there are more chunks required, and the next chunk is returned until all chunks returned
+7. LUA LUA **loops** sending _Poll_ messages if there are more chunks required, and the next chunk is returned
 8. If the status returned in _Stopped_ (0) then finish.
 9. After the timeout period (ms) in the response another go back to 7
