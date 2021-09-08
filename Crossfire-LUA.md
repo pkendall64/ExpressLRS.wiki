@@ -27,6 +27,8 @@ There are 2 main workflows.
 5. If the user presses **Return** LUA sends a _Stop_ (5) and the status is reset to 0 and first chunk returned, go back to 3
 6. After the timeout period (ms) LUA sends a _Poll_ message, the status is updated and the first chunk returned, go back to 3
 
+http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/pkendall64/ExpressLRS/Crossfire-LUA-Simple.md
+
 ## Confirmation Workflow
 
 1. LUA sends a _Start_ (1) command
