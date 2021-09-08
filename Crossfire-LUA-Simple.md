@@ -10,17 +10,17 @@ User -> LUA : Enter
 LUA -> TX : send 'Start (1)'
 TX -> TX : set status 'Running (2)'
 TX -> LUA : return status chunk 0
-loop until all chunks read
+loop #LightBlue until all chunks read
     LUA -> TX : send 'Poll (6)'
     TX -> LUA : return next chunk
 end
-group Repeating Until status == 'Stopped (0)'
-    group Optional
+group #LightGreen Repeating Until status == 'Stopped (0)'
+    group #Gold Optional
         User -> LUA : Return
         LUA -> TX : send 'Stop (5)'
         TX -> TX : stop task; set status 'Stopped (0)'
         TX -> LUA : return status chunk 0
-        loop until all chunks read
+        loop #LightBlue until all chunks read
             LUA -> TX : send 'Poll (6)'
             TX -> LUA : return next chunk
         end
@@ -30,7 +30,7 @@ group Repeating Until status == 'Stopped (0)'
     LUA -> TX : send 'Poll (6)'
     TX -> TX : get updated status
     TX -> LUA : return status chunk 0
-    loop until all chunks read
+    loop #LightBlue until all chunks read
         LUA -> TX : send 'Poll (6)'
         TX -> LUA : return next chunk
     end
