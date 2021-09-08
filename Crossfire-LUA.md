@@ -27,7 +27,7 @@ There are 2 main workflows.
 5. If the user presses **Return** LUA sends a _Stop_ (5) and the status is reset to 0 and first chunk returned, go back to 3
 6. After the timeout period (ms) LUA sends a _Poll_ message, the status is updated and the first chunk returned, go back to 3
 
-![Simple Workflow](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/pkendall64/ExpressLRS/Crossfire-LUA-Simple.md)
+![Simple Workflow](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/pkendall64/ExpressLRS/Crossfire-LUA-Simple.md)
 
 ## Confirmation Workflow
 
@@ -45,4 +45,4 @@ There are 2 main workflows.
       4. If the status returned in _Stopped_ (0) then finish.
       5. After the timeout period (ms) LUA sends a _Poll_ message, the status is updated and the first chunk returned, go back to iii
 
-![Confirmation Workflow](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/pkendall64/ExpressLRS/Crossfire-LUA-Confirmation.md)
+![Confirmation Workflow](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/pkendall64/ExpressLRS/Crossfire-LUA-Confirmation.md)
