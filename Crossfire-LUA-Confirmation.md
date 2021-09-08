@@ -17,7 +17,7 @@ end
 
 == Await Confirmation ==
 
-alt #LightGreen Enter
+alt #LightGreen Enter (Confirm)
     User -> LUA : Enter
     LUA -> TX : send 'Confimed (4)'
     TX -> TX : set status 'Running (2)'
