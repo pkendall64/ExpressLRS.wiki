@@ -54,7 +54,7 @@ There are 2 main workflows.
 | LUA | Module |
 | --- | --- |
 | Send `START` | |
-| | set status to `Running`, and sends chunk 0 of 3 |
+| | set status to `Running`, and sends chunk 0 (assuming 3 chunks) |
 | 1) Sends `Poll` | |
 | | sends chunk 1 of previous status |
 | Sends `Poll` | |
@@ -63,7 +63,7 @@ There are 2 main workflows.
 | If timeout then back to 1) | |
 | If user hit RTN | |
 | Send `Stop` | |
-| | set status to `Stopped`, and send chunk 0 of 2 |
+| | set status to `Stopped`, and send chunk 0 (assuming 2 chunks) |
 | Sends `Poll` | |
 | | sends chunk 1 of previous status |
 | Exit popup | |
