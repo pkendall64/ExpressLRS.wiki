@@ -59,12 +59,12 @@ There are 2 main workflows.
 | | sends chunk 1 of previous status |
 | Sends `Poll` | |
 | | sends chunk 2 of previous status |
-| Waits for user to press RTN or 200ms (timeout) | |
+| last chunk received and status not `Stopped` so wait for user to press RTN or 200ms (timeout) | |
 | If timeout then back to 1) | |
 | If user hit RTN | |
 | Send `Stop` | |
 | | set status to `Stopped`, and send chunk 0 (assuming 2 chunks) |
 | Sends `Poll` | |
 | | sends chunk 1 of previous status |
-| Exit popup | |
+| last chunk received and status is `Stopped` so Exit popup | |
 
