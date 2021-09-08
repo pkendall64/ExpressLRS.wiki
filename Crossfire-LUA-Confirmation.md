@@ -1,6 +1,6 @@
 @startuml
 
-title "Simple Command Message Flow"
+title "Confirmation Command Message Flow"
 
 actor User
 boundary "LUA" as LUA
