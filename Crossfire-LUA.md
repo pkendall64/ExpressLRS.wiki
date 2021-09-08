@@ -46,3 +46,25 @@ There are 2 main workflows.
       5. After the timeout period (ms) LUA sends a _Poll_ message, the status is updated and the first chunk returned, go back to 'c' above.
 
 ![Confirmation Workflow](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/pkendall64/ExpressLRS/Crossfire-LUA-Confirmation.md)
+
+# Example 
+ 
+## User selects 'Bind'
+
+| LUA | Module |
+| --- | --- |
+| Send `START` | |
+| | set status to `Running`, and sends chunk 0 of 3 |
+| 1) Sends `Poll` | |
+| | sends chunk 1 of previous status |
+| Sends `Poll` | |
+| | sends chunk 2 of previous status |
+| Waits for user to press RTN or 200ms (timeout) | |
+| If timeout then back to 1) | |
+| If user hit RTN | |
+| Send `Stop` | |
+| | set status to `Stopped`, and send chunk 0 of 2 |
+| Sends `Poll` | |
+| | sends chunk 1 of previous status |
+| Exit popup | |
+
