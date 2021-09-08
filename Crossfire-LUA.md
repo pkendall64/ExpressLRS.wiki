@@ -43,6 +43,6 @@ There are 2 main workflows.
       2. The action is performed and the status is updated to _Running_ (2), this first chunk of the status is returned
       3. LUA **loops** sending _Poll_ messages if there are more chunks required, and the next chunk is returned
       4. If the status returned in _Stopped_ (0) then finish.
-      5. After the timeout period (ms) LUA sends a _Poll_ message, the status is updated and the first chunk returned, go back to iii
+      5. After the timeout period (ms) LUA sends a _Poll_ message, the status is updated and the first chunk returned, go back to 'c' above.
 
 ![Confirmation Workflow](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wiki/pkendall64/ExpressLRS/Crossfire-LUA-Confirmation.md)
