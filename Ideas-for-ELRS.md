@@ -1,7 +1,10 @@
 # ESP 2400 Tx
 * WS2812 on GPIO15
   * ~~extensions to RGB led colors for status~~
-  * https://github.com/ExpressLRS/ExpressLRS/pull/585
+    * https://github.com/ExpressLRS/ExpressLRS/pull/585
+  * Event framework for
+    * listeners: OLED, TFT, LUA, RGB
+    * sources: LUA, Joystick
 
 # ESP 2400 Rx
   * ~~Betaflight Passthrough could return the target_name when a special telemetry message is sent~~
