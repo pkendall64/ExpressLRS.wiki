@@ -193,11 +193,9 @@ Extra (optional) serial port pins
 ```cpp
 /*
  * Ghost TX
- * These should really be removed and use the regualr PA defines above
  */
-#define GPIO_PIN_PA_SE2622L_ENABLE  // Pin used to enable the power amplifier, active HIGH, (GHOST only)
-#define GPIO_PIN_ANT_CTRL_1         // Enable the TX side of the PA, active HIGH, antenna 1 (GHOST only)
-#define GPIO_PIN_ANT_CTRL_2         // Enable the RX side of the PA, active HIGH, antenna 2 (GHOST only)
+#define GPIO_PIN_ANT_CTRL_1         // Connect Antenna 1 to the PA, active HIGH (GHOST only)
+#define GPIO_PIN_ANT_CTRL_2         // Connect Antenna 2 to the PA, active HIGH (GHOST only)
 ```
 
 ## BETAFPV TX
