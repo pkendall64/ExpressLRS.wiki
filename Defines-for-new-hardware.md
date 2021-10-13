@@ -192,10 +192,10 @@ Extra (optional) serial port pins
 ## GHOST TX
 ```cpp
 /*
- * Ghost TX
+ * Ghost LITE TX
  */
-#define GPIO_PIN_ANT_CTRL_1         // Connect Antenna 1 to the PA, active HIGH (GHOST only)
-#define GPIO_PIN_ANT_CTRL_2         // Connect Antenna 2 to the PA, active HIGH (GHOST only)
+#define GPIO_PIN_ANT_CTRL_1         // Connect Antenna 1 to the PA, active HIGH (GHOST LITE only)
+#define GPIO_PIN_ANT_CTRL_2         // Connect Antenna 2 to the PA, active HIGH (GHOST LITE only)
 ```
 
 ## BETAFPV TX
