@@ -66,10 +66,10 @@ If `GPIO_PIN_LED` is undefined then it defaults to `GPIO_PIN_LED_RED` if defined
 | RX connected | `LED`, `RED`, `GREEN` on |
 | RX disconnected | `LED` flashes (if defined), otherwise `GREEN` flahes |
 | RX WiFi | `LED` fast flashes (if defined) |
-|
+|||
 | TX connected | `RED` on |
 | TX disconnected | `RED` off |
-|
+|||
 | RX/TX radio failed | `GREEN` off, `RED` or `LED` flashes 200ms on 1s off, if defined otherwise |
 
 # RGB LED
