@@ -114,18 +114,19 @@ Defines for pins used by TX OLED displays.
 #define GPIO_PIN_TX_ENABLE          // Enable the TX side of the PA, active HIGH (optional, if not specified then TX active when RX_ENABLE LOW)
 ```
 
-```cpp
-#define GPIO_PIN_RFamp_APC1
-#define GPIO_PIN_RFamp_APC2
-```
-The above defines are used to specify which analog pins are used to set the voltage levels used to drive a power amplifier if using either `POWER_OUTPUT_DACWRITE` or `POWER_OUTPUT_ANALOG` mode.
-
 One of the following should be set to determine how the output power is set. If not are set the the default is to use the `Radio.setOutputPower()` function.
 ```cpp
 #define POWER_OUTPUT_DAC            // use external I2C DAC to set output power, this define contains the I2C address of the DAC chip
 #define POWER_OUTPUT_DACWRITE       // use internal dacWrite function to set value on GPIO_PIN_RFamp_APC2
-#define POWER_OUTPUT_ANALOG         // use internal analogWrite function to set value on GPIO_PIN_RFamp_APC2, GPIO_PIN_RFamp_APC1 is set to 2.7V
+#define POWER_OUTPUT_ANALOG         // use internal analogWrite function to set value on GPIO_PIN_RFamp_APC2
 ```
+```cpp
+#define GPIO_PIN_RFamp_APC1         // Set to 2.7V output when using POWER_OUTPUT_ANALOG, unused otherwise
+#define GPIO_PIN_RFamp_APC2         // Analog pin to set voltage to control power amplifier
+```
+The above defines are used to specify which analog pins are used to set the voltage levels used to drive a power amplifier if using either `POWER_OUTPUT_DACWRITE` or `POWER_OUTPUT_ANALOG` mode.
+
+
 ## Available Power Levels
 The following defines are used to set the min, max and higher power thresholds. Valid values are:
 `PWR_10mW`, `PWR_25mW`, `PWR_50mW`, `PWR_100mW`, `PWR_250mW`, `PWR_500mW`, `PWR_1000mW`, `PWR_2000mW`.
