@@ -112,8 +112,8 @@ Defines for pins used by TX OLED displays.
 #define GPIO_PIN_PA_ENABLE          // Pin used to enable the power amplifier, active HIGH (optional)
 #define GPIO_PIN_RX_ENABLE          // Enable the RX side of the PA, active HIGH (optional, if not specified then RX active when TX_ENABLE LOW)
 #define GPIO_PIN_TX_ENABLE          // Enable the TX side of the PA, active HIGH (optional, if not specified then TX active when RX_ENABLE LOW)
-#define GPIO_PIN_ANT_CTRL_1         // Connect Antenna 1 to the PA, active HIGH
-#define GPIO_PIN_ANT_CTRL_2         // Connect Antenna 2 to the PA, active HIGH
+#define GPIO_PIN_ANT_CTRL_1         // Connect Antenna 1 to the PA, active HIGH (optional)
+#define GPIO_PIN_ANT_CTRL_2         // Connect Antenna 2 to the PA, active HIGH (optional)
 ```
 
 One of the following should be set to determine how the output power is set. If not are set the the default is to use the `Radio.setOutputPower()` function.
