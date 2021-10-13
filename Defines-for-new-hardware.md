@@ -46,7 +46,7 @@ These pins are optional only need to be defined if a Power Amp DAC or external E
 #define TARGET_USE_EEPROM
 #define TARGET_EEPROM_ADDR
 ```
-If an extern EEPROM is used to store the configuration then you must also define `TARGET_USE_EEPROM` and `TARGET_EEPROM_ADDR` with the I2C address of the EEPROM chip.
+If an external EEPROM is used to store the configuration then you must define `TARGET_USE_EEPROM` and also `TARGET_EEPROM_ADDR` with the I2C address of the EEPROM chip.
 
 # LED
 Standard LEDs used to signal status information.
