@@ -5,11 +5,11 @@
 #define GPIO_PIN_RCSIGNAL_TX
 ```
 ## Receiver
-If left undefined or UNDEF_PIN or -1, then the default serial port of the device is used.
+If left undefined or `UNDEF_PIN` or `-1`, then the default serial port of the device is used.
 
 ## Transmitter
 These may be defined as the same pin if the hardware permits. On ESP32 devices, the TX and RX are swapped using pin control commands.
-On STM32 devices, either an external buffer is used (see GPIO_PIN_BUFFER_OE below) or the UART operates in half-duplex mode.
+On STM32 devices, either an external buffer is used (see `GPIO_PIN_BUFFER_OE` below) or the UART operates in half-duplex mode.
 
 ### Optional
 ```cpp
