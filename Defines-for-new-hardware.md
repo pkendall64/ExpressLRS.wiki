@@ -141,7 +141,7 @@ The following defines are used to set the min, max and higher power thresholds. 
 ```
 `POWER_OUTPUT_VALUES` is a list of values from `MinPower` to `MaxPower` that is used as the parameter to the power output function.
 e.g.
-```
+```cpp
 #define POWER_OUTPUT_VALUES {8,12,15}
 ```
 `POWER_OUTPUT_FIXED` is a single value that overrides the `POWER_OUTPUT_VALUES` setting above, and generally used on RXes that
