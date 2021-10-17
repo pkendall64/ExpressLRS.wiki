@@ -18,3 +18,6 @@
   * https://github.com/ExpressLRS/ExpressLRS/pull/527
 * ~~Check firmware during upload to see if it's target name matches~~
   * https://github.com/ExpressLRS/ExpressLRS/pull/545
+
+# General
+* Move binding from a boolean to a connectionState
