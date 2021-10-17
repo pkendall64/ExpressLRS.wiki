@@ -60,17 +60,7 @@ Standard LEDs used to signal status information.
 LED is on of pin is HIGH unless `*_INVERTED` is also defined (if available).
 If `GPIO_PIN_LED` is undefined then it defaults to `GPIO_PIN_LED_RED` if defined.
 
-| Mode | LED state |
-| - | - |
-| RX binding mode | `LED` flashes 2 short flashes with a 1s pause |
-| RX connected | `LED`, `RED`, `GREEN` on |
-| RX disconnected | `LED` flashes (if defined), otherwise `GREEN` flahes |
-| RX WiFi | `LED` fast flashes (if defined) |
-|||
-| TX connected | `RED` on |
-| TX disconnected | `RED` off |
-|||
-| RX/TX radio failed | `GREEN` off, `RED` or `LED` flashes 200ms on 1s off, if defined otherwise |
+See the ExpressLRS documentation web site for details of the LED status indication.
 
 # RGB LED
 Pin used to drive a WS2812 RGB LED. For STM32 devices, the `FAST` pin must also be defined.
