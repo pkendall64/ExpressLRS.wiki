@@ -80,7 +80,7 @@ Pin used to detect button press, if used.
 ```
 
 # Buzzer
-Defines the pin that a PWM controlled buzzer is connected to, if used.
+Defines the pin that a buzzer is connected to, if used.
 ```cpp
 #define GPIO_PIN_BUZZER
 ```
