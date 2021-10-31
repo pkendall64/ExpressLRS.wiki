@@ -21,3 +21,5 @@
 
 # General
 * Move binding from a boolean to a connectionState
+* Change Web UI to user material design
+   - https://materializecss.github.io/materialize/
