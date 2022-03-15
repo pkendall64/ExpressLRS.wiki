@@ -3,6 +3,7 @@
 - [ ] Feature level debugging i.e. DEBUG_LOG is general debugging and DEBUG_RCVR_LINKSTATS should be able to debug independently from DEBUG_LOG
 - [ ] Bump detection on Axis module
 - [ ] Joystick emulate Xbox or PS5 controller
+- [ ] Investigate light-power mode for ESP8285
 
 # Doing
 - [ ] Binary firmware releases
