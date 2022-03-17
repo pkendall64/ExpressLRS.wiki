@@ -1,12 +1,13 @@
 # TODO
 - [ ] Port MUI to main formware
 - [ ] Feature level debugging  i.e. DEBUG_LOG is general debugging and DEBUG_RCVR_LINKSTATS should be able to debug independently from DEBUG_LOG
-- [ ] Bump detection on Axis module
 - [ ] Investigate light-power mode for ESP8285
-- [ ] rx_main.cpp:MspReceiveComplete() allow LUA packets if no model match and allow rx LUA to send back model id
 
 # Doing
+- [ ] Bump detection on Axis module
+- [x] rx_main.cpp:MspReceiveComplete() allow LUA packets if no model match and allow rx LUA to send back model id
 - [ ] Binary firmware releases
+
 ```
 DIY_2400_RX_STM32_CCG_Nano_v0_5_via_STLINK	0x4000  bootloader/sx1280_rx_nano_pcb_v0.5_bootloader.bin
 
