@@ -29,7 +29,7 @@ GHOST_2400_TX_via_STLINK                        0x4000  bootloader/ghost/ghost_t
 GHOST_2400_TX_LITE_via_STLINK                   0x4000  bootloader/ghost/ghost_tx_bootloader.bin
 GHOST_ATTO_2400_RX_via_STLINK                   0x4000  bootloader/ghost/ghost_atto_bootloader.bin
 
-NamimnoRC_VOYAGER_900_TX_via_STLINK             0x4000  bootloader/namimnorc/tx/firmware.bin
+NamimnoRC_VOYAGER_900_TX_via_STLINK             0x4000  bootloader/namimnorc/tx/namimnorc_tx_bootloader.bin
 NamimnoRC_VOYAGER_900_RX_via_STLINK             0x8000  bootloader/namimnorc/rx/voyager_900_bootloader.bin
 NamimnoRC_FLASH_2400_TX_via_STLINK              0x4000  bootloader/namimnorc/tx/namimnorc_tx_bootloader.bin
 NamimnoRC_FLASH_2400_RX_via_STLINK              0x8000  bootloader/namimnorc/rx/flash_2400_bootloader.bin
