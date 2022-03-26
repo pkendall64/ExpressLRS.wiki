@@ -4,7 +4,7 @@
 - [ ] Investigate light-power mode for ESP8285
 
 # Doing
-- [ ] Bump detection on Axis module
+- [x] Bump detection on Axis module
 - [x] rx_main.cpp:MspReceiveComplete() allow LUA packets if no model match and allow rx LUA to send back model id
 - [ ] Binary firmware releases
 
