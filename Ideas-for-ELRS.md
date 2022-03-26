@@ -2,10 +2,14 @@
 - [ ] Port MUI to main formware
 - [ ] Feature level debugging  i.e. DEBUG_LOG is general debugging and DEBUG_RCVR_LINKSTATS should be able to debug independently from DEBUG_LOG
 - [ ] Investigate light-power mode for ESP8285
+- [ ] Add Model/Match to TFT/OLED
+  - Display current model# on idle screen
 
 # Doing
 - [x] Bump detection on Axis module
-- [x] rx_main.cpp:MspReceiveComplete() allow LUA packets if no model match and allow rx LUA to send back model id
+  - in branch `smack-transfer`
+- [x] rx_main.cpp:MspReceiveComplete() allow LUA packets if no model match and allow RX LUA to send back model id
+  - in PR#1436
 - [ ] Binary firmware releases
 
 ```
